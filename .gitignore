@@ -1,28 +1,20 @@
-# --- Dados de RH (nunca versionar) ---------------------------------------
-# Planilha real da empresa. A base ficticia de demonstracao
-# (entrada/avaliacao_exemplo.xlsx) continua versionada.
+
 entrada/avaliacao.xlsx
 entrada/*.xlsx
 !entrada/avaliacao_exemplo.xlsx
 
-# Saidas geradas: payload, pseudonimos, nomes e PDIs
 saida/
 
-# Prompts renderizados pelo preparar_prompt.py - contem dado de RH
 exemplos/exemplo_prompt.txt
 exemplos/exemplo_prompt_evolucao.txt
 
-# Relatorios de estagio e documentos assinados
 relatorios/
 Relatorios/
 
-# --- Segredos ------------------------------------------------------------
 .env
 .env.*
 !.env.exemplo
 
-# --- Artefatos locais do projeto ----------------------------------------
-# Configuracoes e anotacoes de ferramentas de desenvolvimento
 .commandcode/
 apresentacao/
 
@@ -31,7 +23,6 @@ __pycache__/
 .venv/
 venv/
 
-# --- Temporarios de editores / LibreOffice -------------------------------
 *.bak.docx
 .~lock.*#
 ~$*
