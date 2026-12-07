@@ -1,0 +1,5 @@
+# Dependencias do projeto (instale no .venv: .venv/bin/pip install -r requirements.txt)
+numpy==2.5.4
+openpyxl==3.1.5
+pandas==3.0.6
+fpdf2==2.9.0
