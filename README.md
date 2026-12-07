@@ -73,23 +73,6 @@ O esquema esperado tem cinco abas: `ciclo`, `ciclo_colaborador`,
 `ciclo_colaborador_avaliacao`, `ciclo_colaborador_competencia` e
 `ciclo_colaborador_nine_box`.
 
-## Acessar de outro dispositivo
-
-O servidor escuta só em `127.0.0.1`. O painel expõe dados de RH, então **não o exponha na
-internet** — use apenas a rede local.
-
-Túnel SSH (na máquina do painel, `sudo apt install openssh-server`), e no cliente:
-
-```bash
-ssh -N -L 8765:127.0.0.1:8765 usuario@IP_DA_MAQUINA
-```
-
-Ou, sem instalar SSH, publicando a porta apenas na LAN:
-
-```bash
-socat TCP-LISTEN:8080,bind=$(hostname -I | awk '{print $1}'),reuseaddr,fork TCP:127.0.0.1:8765
-```
-
 ## Estrutura
 
 | Arquivo | Papel |
@@ -114,7 +97,7 @@ Endpoints: `/api/colaboradores`, `/api/colaborador`, `/api/consolidado`, `/api/p
   `.gitignore`.
 
 > A camada gratuita do Gemini pode usar o conteúdo para melhorar produtos e admite revisão
-> humana. Use dados sintéticos no tier gratuito; dados reais apenas em tier pago e com
+> humana. Use dados sintéticos no tier gratuito, dados reais apenas em tier pago e com
 > autorização formal.
 
 ## CLI
